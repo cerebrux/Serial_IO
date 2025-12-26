@@ -1,0 +1,31 @@
+{
+    "name": "serial_io",
+    "version": "1.1.0",
+    "description": "A library for simplified reading and writing of data from/to the Serial Port.",
+    "keywords": "serial, communication, input, output, print, println",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/cerebrux/Serial_IO"
+    },
+    "authors": [
+        {
+            "name": "Aristides S. Bouras",
+            "maintainer": false
+        },
+        {
+            "name": "Salih Emin",
+            "maintainer": true
+        }
+    ],
+    "license": "Public Domain",
+    "frameworks": "arduino",
+    "platforms": "*",
+    "export": {
+        "include": [
+            "serial_io.h",
+            "LICENSE",
+            "README.md",
+            "library.properties"
+        ]
+    }
+}
